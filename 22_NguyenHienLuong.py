@@ -21,3 +21,16 @@ if not student_list:
 else:
     for student in student_list:
     print(f" - Ten: {student['name']}, Nam sinh: {student['year_of_birth']}, Dia chi: {student['address']}")
+
+### VIẾT CODE CỦA BẠN VÀO ĐÂY ###
+print("--- KET QUA TIM KIEM ---")
+found_list = []
+for student in student_list:
+    if search_name.lower() in student['name'].lower():
+        found_list.append(student)
+
+if not found_list:
+    print("Khong tim thay sinh vien nao.")
+else:
+    for student in found_list:
+        print(f" - Ten: {student['name']}, Nam sinh: {student['year_of_birth']}, Dia chi: {student['address']}")
